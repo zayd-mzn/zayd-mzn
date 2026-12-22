@@ -2,6 +2,8 @@
 
 <p align="center">
   Cybersecurity Engineering Student @ INPT &nbsp;·&nbsp; Offensive Security &nbsp;·&nbsp; AI Security Tools
+  <br/>
+  <a href="https://meziane-zayd-portfolio.xyz/">meziane-zayd-portfolio.xyz</a>
 </p>
 
 ---
