@@ -1,23 +1,59 @@
-<h1 align="center">Hey, I'm Zayd 👋</h1>
+<h1 align="center">Zayd Meziane</h1>
 
 <p align="center">
-  <em>Cybersecurity Student @ INPT &nbsp;·&nbsp; CTF Player &nbsp;·&nbsp; Builder</em>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF41&center=true&vCenter=true&width=435&lines=Cybersecurity+Student+%40+INPT;CTF+Player;Offensive+Security+%7C+Web+App+Sec;Always+learning%2C+always+hacking." alt="Typing SVG" />
+  Cybersecurity Engineering Student @ INPT &nbsp;·&nbsp; Offensive Security &nbsp;·&nbsp; AI Security Tools
 </p>
 
 ---
 
-## About Me
+## About
 
-- Studying **Cybersecurity & Digital Trust** at **INPT**, Rabat, Morocco
-- Active CTF player with team **lm07cinine** — web exploitation, binary exploitation, reverse engineering & cryptography
-- **3× first place** at national/international hackathons
+I break things to understand them, then build tools to do it faster.
+
+Currently studying **Cybersecurity & Digital Trust** at INPT, Rabat. My work sits at the intersection of **offensive security** and **AI** — building tools that automate or augment security work, competing on HackTheBox, and doing ML security research on the side.
+
+- **3× first place** at national and international hackathons
+- **5 offensive/defensive security certifications**
 - Leads the **INPT Blockchain Club**
-- Holds **5 offensive/defensive security certifications**
-- Building AI security tools and Web3 projects on the side
+
+---
+
+## Current Research
+
+### Trigger-Agnostic Neural Backdoor Detection via Mechanistic Interpretability
+
+Detecting backdoored neural networks **without ever seeing the trigger** — from clean inputs only.
+
+Most backdoor detection methods require knowing or recovering the trigger. This approach doesn't. Instead, it fingerprints suspicious models from their internal activations using three feature families:
+
+- **Statistical** — per-neuron kurtosis, bimodality, rare-but-large activation units
+- **SAE (Sparse Autoencoder)** — learned sparse representations per layer, trained per model
+- **Causal** — activation patching between clean input pairs to isolate backdoor-responsible circuits
+
+The detector trains on these fingerprints and classifies models as clean or backdoored — no trigger needed, no access to poisoned training data.
+
+→ [View the repo](https://github.com/zayd-mzn/Trigger-Agnostic-Neural-Backdoor-Detection-via-Mechanistic-Interpretability)
+
+---
+
+## Projects
+
+| Project | Description | Tech |
+|--------|-------------|------|
+| [VibeCheck](https://github.com/zayd-mzn/VibeCheck) | Agentic security auditor — paste a GitHub URL, get a plain-English security report with copy-paste fixes | TypeScript · AI |
+| [CIM](https://github.com/zayd-mzn/ethonline2026) | Cyber Intel Marketplace — AI agents pay per query via x402 on Hedera for threat intelligence. ETHOnline 2026 | TypeScript · Web3 |
+| [SecureBox](https://github.com/zayd-mzn/SecureBox) | Secure collaborative file sharing — role-based access, MFA, file encryption & versioning | Python · Flask · React |
+| [30 Cybersecurity Projects](https://github.com/zayd-mzn/30-cybersecurity-projects) | 30 hands-on security tools built from scratch — network, crypto, web exploitation | Python · Bash |
+
+---
+
+## Skills & Tools
+
+| Category | |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) |
+| **Security** | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white) |
+| **Platforms** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
 
 ---
 
@@ -32,32 +68,9 @@
 
 ---
 
-## Skills & Tools
+## CTF & HackTheBox
 
-| Category | |
-|---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white) |
-| **Security** | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white) |
-| **Platforms** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
-
----
-
-## Projects
-
-| Project | Description | Tech |
-|--------|-------------|------|
-| [VibeCheck](https://github.com/zayd-mzn/VibeCheck) | Agentic security auditor — paste a GitHub URL, get a plain-English security report with copy-paste fixes | TypeScript · AI |
-| [CIM](https://github.com/zayd-mzn/ethonline2026) | Cyber Intel Marketplace — AI agents pay per query via x402 on Hedera for threat intelligence. ETHOnline 2026 | TypeScript · Web3 · Hedera |
-| [SecureBox](https://github.com/zayd-mzn/SecureBox) | Secure collaborative file sharing — role-based access, MFA, file encryption & versioning | Python · Flask · React · JWT |
-| [Backdoor Detection](https://github.com/zayd-mzn/Trigger-Agnostic-Neural-Backdoor-Detection-via-Mechanistic-Interpretability) | Detecting backdoored neural nets from clean inputs — activation patching & SAE fingerprints | Python · PyTorch |
-| [30 Cybersecurity Projects](https://github.com/zayd-mzn/30-cybersecurity-projects) | 30 hands-on security tools built from scratch — network, crypto, web exploitation | Python · Bash |
-| [Blockchain Game](https://github.com/zayd-mzn/Blockchain-Simulation-Game) | Interactive educational game teaching blockchain: Smart Contracts, PoW Mining, DAO Governance | JavaScript |
-
----
-
-## CTF Writeups
-
-CTF player with team **lm07cinine** — focused on web exploitation, binary exploitation, reverse engineering & cryptography. Writeups in the [ctf-writeups](https://github.com/zayd-mzn/ctf-writeups) repo.
+Active on **HackTheBox** — working through machines and challenges across web exploitation, binary exploitation, and reverse engineering. Writeups documenting solutions are in the [ctf-writeups](https://github.com/zayd-mzn/ctf-writeups) repo.
 
 ---
 
@@ -70,13 +83,13 @@ CTF player with team **lm07cinine** — focused on web exploitation, binary expl
   <a href="https://www.linkedin.com/in/zayd-meziane-82914830a/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://zayd-mzn.itch.io/">
-    <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" />
+  <a href="https://profile.hackthebox.com/profile/019cc975-0e89-709f-9cda-57907bf9f5a2">
+    <img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" />
   </a>
   <a href="https://app.hackviser.com/profile">
     <img src="https://img.shields.io/badge/Hackviser-FF6B35?style=for-the-badge&logo=hackthebox&logoColor=white" />
   </a>
-  <a href="https://profile.hackthebox.com/profile/019cc975-0e89-709f-9cda-57907bf9f5a2">
-    <img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" />
+  <a href="https://zayd-mzn.itch.io/">
+    <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" />
   </a>
 </p>
