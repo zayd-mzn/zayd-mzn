@@ -43,9 +43,10 @@ The detector trains on these fingerprints and classifies models as clean or back
 | Project | Description | Tech |
 |--------|-------------|------|
 | [VibeCheck](https://github.com/zayd-mzn/VibeCheck) | Agentic security auditor — paste a GitHub URL, get a plain-English security report with copy-paste fixes | TypeScript · AI |
-| [CIM](https://github.com/zayd-mzn/ethonline2026) | Cyber Intel Marketplace — AI agents pay per query via x402 on Hedera for threat intelligence. ETHOnline 2026 | TypeScript · Web3 |
+| [CIM](https://github.com/zayd-mzn/cim-hccc) | Cyber Intel Marketplace — autonomous AI agents pay per query via x402 on Hedera for threat intelligence | TypeScript · Web3 |
 | [SecureBox](https://github.com/zayd-mzn/SecureBox) | Secure collaborative file sharing — role-based access, MFA, file encryption & versioning | Python · Flask · React |
-| [30 Cybersecurity Projects](https://github.com/zayd-mzn/30-cybersecurity-projects) | 30 hands-on security tools built from scratch — network, crypto, web exploitation | Python · Bash |
+| [HTB Writeups](https://github.com/zayd-mzn/htb-writeups) | HackTheBox machine writeups across Easy → Insane, plus technique deep-dives | Markdown |
+| [15 Cybersecurity Projects](https://github.com/zayd-mzn/15-cybersecurity-projects) | 15 hands-on security tools built from scratch — network, crypto, web exploitation | Python · Bash |
 
 ---
 
