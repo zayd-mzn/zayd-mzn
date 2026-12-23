@@ -70,9 +70,11 @@ The detector trains on these fingerprints and classifies models as clean or back
 
 ---
 
-## CTF & HackTheBox
+## HackTheBox
 
-Active on **HackTheBox** — working through machines and challenges across web exploitation, binary exploitation, and reverse engineering. Writeups documenting solutions are in the [ctf-writeups](https://github.com/zayd-mzn/ctf-writeups) repo.
+**Level 39 — Skilled** &nbsp;·&nbsp; Active across web exploitation, binary exploitation, and reverse engineering.
+
+Writeups for machines I've solved, including notes on techniques encountered along the way → [htb-writeups](https://github.com/zayd-mzn/htb-writeups)
 
 ---
 
